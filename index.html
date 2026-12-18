@@ -1,0 +1,2038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desert Fire Tacos N Bar | Taco Cart Catering &amp; Agua Fresca Bar</title>
+  <meta
+    name="description"
+    content="All-inclusive per-person taco cart catering & house-made Agua Fresca bar serving Desert Hot Springs, Palm Springs, Palm Desert, and the Coachella Valley."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --charcoal-950: #14100e;
+      --charcoal-900: #1e1815;
+      --charcoal-800: #2a211d;
+      --charcoal-700: #3c302a;
+      --terracotta-600: #b83d1c;
+      --terracotta-500: #cf4e27;
+      --terracotta-400: #e36a42;
+      --sunset-orange: #e87a35;
+      --gold-500: #d99b26;
+      --gold-400: #eab548;
+      --gold-200: #f9e1a8;
+      --sand-50: #fcf9f4;
+      --sand-100: #f5ede2;
+      --sand-200: #e8d9c5;
+      --sand-300: #d6c0a4;
+      --text-dark: #211a16;
+      --text-muted: #5c4e46;
+      --text-light: #f8f2ea;
+      --text-light-muted: #cbbba8;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-soft: 0 12px 32px rgba(20, 16, 14, 0.08);
+      --shadow-card: 0 18px 42px rgba(20, 16, 14, 0.14);
+      --shadow-glow: 0 12px 30px rgba(207, 78, 39, 0.35);
+      --max-width: 1180px;
+      --header-height: 76px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--sand-50);
+      color: var(--text-dark);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+      margin: 0;
+      line-height: 1.18;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    section {
+      scroll-margin-top: calc(var(--header-height) + 12px);
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 30px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn:focus-visible {
+      outline: 3px solid var(--gold-400);
+      outline-offset: 3px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--terracotta-500), var(--sunset-orange));
+      color: #ffffff;
+      box-shadow: var(--shadow-glow);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      background: linear-gradient(135deg, var(--terracotta-600), var(--terracotta-500));
+      box-shadow: 0 16px 34px rgba(207, 78, 39, 0.45);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-400), var(--gold-500));
+      color: var(--charcoal-950);
+      box-shadow: 0 10px 26px rgba(217, 155, 38, 0.3);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+    }
+
+    .btn-outline-light {
+      background: rgba(255, 255, 255, 0.07);
+      color: var(--text-light);
+      border-color: rgba(234, 181, 72, 0.55);
+      backdrop-filter: blur(6px);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(234, 181, 72, 0.16);
+      border-color: var(--gold-400);
+      transform: translateY(-2px);
+    }
+
+    /* Section Headers */
+    .section-pad {
+      padding: 88px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 52px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--terracotta-500);
+      margin-bottom: 12px;
+    }
+
+    .eyebrow-dark-bg {
+      color: var(--gold-400);
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 2.9rem);
+      color: var(--charcoal-900);
+      margin-bottom: 14px;
+    }
+
+    .section-title-light {
+      color: var(--text-light);
+    }
+
+    .section-subtitle {
+      font-size: 1.06rem;
+      color: var(--text-muted);
+    }
+
+    .section-subtitle-light {
+      color: var(--text-light-muted);
+    }
+
+    /* Navbar */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: var(--header-height);
+      z-index: 1000;
+      background: rgba(20, 16, 14, 0.86);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(234, 181, 72, 0.16);
+      transition: background 0.25s ease;
+    }
+
+    .nav-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--text-light);
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, var(--terracotta-500), var(--gold-500));
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 6px 16px rgba(207, 78, 39, 0.35);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-name {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .brand-loc {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold-400);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-light-muted);
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-400);
+    }
+
+    .nav-cta {
+      display: none;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      border: 1px solid rgba(234, 181, 72, 0.3);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-light);
+      cursor: pointer;
+    }
+
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      top: var(--header-height);
+      left: 0;
+      right: 0;
+      background: var(--charcoal-900);
+      border-bottom: 1px solid rgba(234, 181, 72, 0.2);
+      padding: 20px;
+      z-index: 999;
+      flex-direction: column;
+      gap: 8px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+    }
+
+    .mobile-drawer a {
+      padding: 12px 14px;
+      border-radius: 10px;
+      color: var(--text-light);
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    .mobile-drawer a:hover {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--gold-400);
+    }
+
+    .mobile-drawer .btn {
+      margin-top: 8px;
+      width: 100%;
+    }
+
+    @media (min-width: 900px) {
+      .nav-links {
+        display: flex;
+      }
+      .nav-cta {
+        display: inline-flex;
+        padding: 10px 22px;
+        font-size: 0.88rem;
+      }
+      .menu-toggle,
+      .mobile-drawer {
+        display: none !important;
+      }
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      min-height: 92vh;
+      padding: calc(var(--header-height) + 56px) 0 110px;
+      display: flex;
+      align-items: center;
+      background:
+        radial-gradient(circle at 78% 24%, rgba(234, 181, 72, 0.32) 0%, rgba(232, 122, 53, 0.2) 28%, transparent 58%),
+        radial-gradient(circle at 20% 80%, rgba(207, 78, 39, 0.25) 0%, transparent 50%),
+        linear-gradient(165deg, #16110f 0%, #2a1813 48%, #472116 82%, #6d311b 100%);
+      color: var(--text-light);
+      overflow: hidden;
+    }
+
+    .hero-sun {
+      position: absolute;
+      top: 12%;
+      right: 8%;
+      width: clamp(220px, 32vw, 420px);
+      height: clamp(220px, 32vw, 420px);
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(249, 225, 168, 0.28) 0%, rgba(234, 181, 72, 0.14) 45%, transparent 72%);
+      pointer-events: none;
+      filter: blur(2px);
+    }
+
+    .hero-horizon {
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      right: 0;
+      width: 100%;
+      height: auto;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(234, 181, 72, 0.14);
+      border: 1px solid rgba(234, 181, 72, 0.36);
+      color: var(--gold-200);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.25rem, 5.2vw, 4.1rem);
+      font-weight: 800;
+      line-height: 1.09;
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+
+    .hero-title .accent {
+      color: var(--gold-400);
+      font-style: italic;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.06rem, 2vw, 1.32rem);
+      color: var(--sand-200);
+      max-width: 630px;
+      margin-bottom: 32px;
+      font-weight: 500;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 40px;
+    }
+
+    .hero-highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 14px;
+      max-width: 680px;
+    }
+
+    .hero-stat {
+      background: rgba(20, 16, 14, 0.56);
+      border: 1px solid rgba(234, 181, 72, 0.2);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-stat strong {
+      display: block;
+      color: var(--gold-400);
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .hero-stat span {
+      font-size: 0.84rem;
+      color: var(--text-light-muted);
+    }
+
+    .hero-feature-card {
+      background: rgba(24, 18, 15, 0.78);
+      border: 1px solid rgba(234, 181, 72, 0.28);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      backdrop-filter: blur(14px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+    }
+
+    .hero-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(234, 181, 72, 0.18);
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+    }
+
+    .hero-card-top h3 {
+      color: var(--gold-400);
+      font-size: 1.35rem;
+    }
+
+    .hero-pill {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(207, 78, 39, 0.25);
+      border: 1px solid rgba(227, 106, 66, 0.5);
+      color: #ffd8ca;
+    }
+
+    .hero-card-list {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .hero-card-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      font-size: 0.94rem;
+      color: var(--sand-100);
+    }
+
+    .hero-card-list svg {
+      flex-shrink: 0;
+      margin-top: 3px;
+      color: var(--gold-400);
+    }
+
+    .hero-card-note {
+      font-size: 0.84rem;
+      color: var(--gold-200);
+      background: rgba(234, 181, 72, 0.1);
+      border-radius: var(--radius-sm);
+      padding: 11px 14px;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1.25fr 0.85fr;
+        gap: 48px;
+      }
+    }
+
+    /* Package Section (Main Highlight) */
+    .package-section {
+      background: var(--sand-100);
+      position: relative;
+    }
+
+    .package-shell {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--sand-200);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .package-banner {
+      background: linear-gradient(120deg, var(--charcoal-950), var(--charcoal-800) 60%, #4e2214);
+      color: var(--text-light);
+      padding: 34px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      border-bottom: 3px solid var(--gold-500);
+    }
+
+    .package-banner-text .tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold-400);
+      margin-bottom: 6px;
+    }
+
+    .package-banner-text h3 {
+      font-size: clamp(1.55rem, 3vw, 2.15rem);
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .package-banner-text p {
+      color: var(--gold-200);
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    .package-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+      padding: 34px 28px;
+    }
+
+    .pkg-card {
+      background: var(--sand-50);
+      border: 1px solid var(--sand-200);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .pkg-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-soft);
+      border-color: var(--terracotta-400);
+    }
+
+    .pkg-card-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .pkg-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(207, 78, 39, 0.14), rgba(217, 155, 38, 0.2));
+      color: var(--terracotta-600);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .pkg-card h4 {
+      font-size: 1.2rem;
+      color: var(--charcoal-900);
+    }
+
+    .pkg-list {
+      display: grid;
+      gap: 9px;
+    }
+
+    .pkg-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.95rem;
+      color: var(--text-dark);
+    }
+
+    .pkg-list li svg {
+      flex-shrink: 0;
+      margin-top: 4px;
+      color: var(--terracotta-500);
+    }
+
+    .agua-tiers {
+      display: grid;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .agua-tier-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: #ffffff;
+      border: 1px solid var(--sand-200);
+      border-left: 4px solid var(--gold-500);
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+
+    .agua-tier-row strong {
+      color: var(--charcoal-900);
+    }
+
+    .agua-tier-row span {
+      color: var(--terracotta-600);
+      font-weight: 700;
+      text-align: right;
+    }
+
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .timeline-pill {
+      background: #ffffff;
+      border: 1px solid var(--sand-200);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    .timeline-pill strong {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--terracotta-600);
+    }
+
+    .timeline-pill span {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .package-footer-bar {
+      background: var(--sand-100);
+      border-top: 1px solid var(--sand-200);
+      padding: 22px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .package-footer-bar p {
+      font-weight: 600;
+      color: var(--charcoal-800);
+      font-size: 0.98rem;
+    }
+
+    /* Menu Highlights Section */
+    .menu-section {
+      background: var(--charcoal-950);
+      color: var(--text-light);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .menu-section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 15% 18%, rgba(207, 78, 39, 0.16), transparent 42%),
+        radial-gradient(circle at 85% 82%, rgba(217, 155, 38, 0.12), transparent 44%);
+      pointer-events: none;
+    }
+
+    .menu-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 26px;
+    }
+
+    .menu-card {
+      background: linear-gradient(180deg, rgba(42, 33, 29, 0.95), rgba(26, 20, 17, 0.98));
+      border: 1px solid rgba(234, 181, 72, 0.22);
+      border-radius: var(--radius-lg);
+      padding: 30px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.32);
+    }
+
+    .menu-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid rgba(234, 181, 72, 0.16);
+      padding-bottom: 16px;
+    }
+
+    .menu-card-top h3 {
+      font-size: 1.48rem;
+      color: var(--gold-400);
+    }
+
+    .menu-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(207, 78, 39, 0.22);
+      border: 1px solid rgba(227, 106, 66, 0.45);
+      color: #ffd5c7;
+      white-space: nowrap;
+    }
+
+    .menu-items {
+      display: grid;
+      gap: 12px;
+    }
+
+    .menu-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+    }
+
+    .menu-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--terracotta-400);
+      margin-top: 8px;
+      flex-shrink: 0;
+      box-shadow: 0 0 0 3px rgba(227, 106, 66, 0.2);
+    }
+
+    .menu-item strong {
+      display: block;
+      font-size: 1rem;
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .menu-item span {
+      display: block;
+      font-size: 0.86rem;
+      color: var(--text-light-muted);
+    }
+
+    .menu-note {
+      margin-top: auto;
+      padding: 11px 14px;
+      border-radius: var(--radius-sm);
+      background: rgba(234, 181, 72, 0.1);
+      border: 1px dashed rgba(234, 181, 72, 0.4);
+      color: var(--gold-200);
+      font-size: 0.86rem;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    /* How Booking Works */
+    .steps-section {
+      background: var(--sand-50);
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 26px;
+      position: relative;
+    }
+
+    .step-card {
+      background: #ffffff;
+      border: 1px solid var(--sand-200);
+      border-radius: var(--radius-lg);
+      padding: 32px 26px;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .step-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold-500);
+    }
+
+    .step-number {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--terracotta-500), var(--gold-500));
+      color: #ffffff;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 22px rgba(207, 78, 39, 0.28);
+    }
+
+    .step-card h3 {
+      font-size: 1.32rem;
+      color: var(--charcoal-900);
+      margin-bottom: 10px;
+    }
+
+    .step-card p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    /* Quote Request & Contact Section */
+    .quote-section {
+      background: linear-gradient(180deg, var(--sand-100) 0%, var(--sand-200) 100%);
+    }
+
+    .quote-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    @media (min-width: 920px) {
+      .quote-layout {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 38px;
+      }
+    }
+
+    .quote-form-card {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--sand-200);
+      padding: 34px 28px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .quote-form-card h3 {
+      font-size: 1.7rem;
+      color: var(--charcoal-900);
+      margin-bottom: 8px;
+    }
+
+    .quote-form-card > p {
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      font-size: 0.96rem;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 600px) {
+      .form-grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+      }
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .field label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--charcoal-800);
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      padding: 13px 15px;
+      border-radius: 12px;
+      border: 1.5px solid var(--sand-300);
+      background: var(--sand-50);
+      font-family: inherit;
+      font-size: 1rem;
+      color: var(--text-dark);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--terracotta-500);
+      background: #ffffff;
+      box-shadow: 0 0 0 4px rgba(207, 78, 39, 0.14);
+    }
+
+    .agua-preview-box {
+      border-radius: 14px;
+      padding: 15px 18px;
+      background: linear-gradient(135deg, rgba(234, 181, 72, 0.16), rgba(207, 78, 39, 0.1));
+      border: 1.5px solid rgba(217, 155, 38, 0.55);
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      transition: all 0.2s ease;
+    }
+
+    .agua-preview-box svg {
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: var(--terracotta-600);
+    }
+
+    .agua-preview-box strong {
+      display: block;
+      color: var(--charcoal-900);
+      font-size: 0.96rem;
+      margin-bottom: 2px;
+    }
+
+    .agua-preview-box span {
+      display: block;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .form-submit-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 6px;
+    }
+
+    .form-submit-wrap .btn {
+      width: 100%;
+    }
+
+    .form-helper {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    .quote-confirmation {
+      display: none;
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 12px;
+      background: #eef7ef;
+      border: 1px solid #9fd1a6;
+      color: #1f4f28;
+      font-size: 0.92rem;
+    }
+
+    .quote-confirmation.visible {
+      display: block;
+    }
+
+    /* Direct Contact Card */
+    .contact-card {
+      background: linear-gradient(160deg, var(--charcoal-950), var(--charcoal-800));
+      color: var(--text-light);
+      border-radius: var(--radius-lg);
+      padding: 34px 28px;
+      border: 1px solid rgba(234, 181, 72, 0.26);
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .contact-card h3 {
+      font-size: 1.6rem;
+      color: var(--gold-400);
+    }
+
+    .contact-card > p {
+      color: var(--text-light-muted);
+      font-size: 0.95rem;
+    }
+
+    .contact-links {
+      display: grid;
+      gap: 14px;
+    }
+
+    .contact-link-box {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(234, 181, 72, 0.22);
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+      word-break: break-word;
+    }
+
+    .contact-link-box:hover {
+      background: rgba(234, 181, 72, 0.14);
+      border-color: var(--gold-400);
+      transform: translateY(-2px);
+    }
+
+    .contact-link-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--terracotta-500), var(--gold-500));
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .contact-link-label {
+      display: block;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--gold-400);
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .contact-link-val {
+      display: block;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .contact-base-box {
+      padding-top: 16px;
+      border-top: 1px solid rgba(234, 181, 72, 0.18);
+      font-size: 0.9rem;
+      color: var(--text-light-muted);
+    }
+
+    .contact-base-box strong {
+      color: #ffffff;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--charcoal-950);
+      color: var(--text-light-muted);
+      padding: 52px 0 34px;
+      border-top: 3px solid var(--terracotta-500);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      padding-bottom: 30px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1.1fr 1.2fr;
+        align-items: start;
+      }
+    }
+
+    .footer-brand h3 {
+      font-size: 1.45rem;
+      color: var(--gold-400);
+      margin-bottom: 8px;
+    }
+
+    .footer-brand p {
+      font-size: 0.92rem;
+      max-width: 420px;
+    }
+
+    .footer-areas h4 {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold-400);
+      margin-bottom: 12px;
+    }
+
+    .area-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .area-chip {
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(234, 181, 72, 0.2);
+      color: var(--sand-100);
+      font-size: 0.84rem;
+      font-weight: 500;
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.85rem;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .btn,
+      .pkg-card,
+      .step-card,
+      .contact-link-box {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Desert Fire Tacos N Bar Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2c.6 3.2-1.2 4.8-1.2 7.2 0 1.4 1 2.5 2.4 2.5 1.7 0 2.8-1.5 2.8-3.4 2.4 1.9 3.5 4.5 3.5 7A7.5 7.5 0 1 1 4.5 15c0-3.4 2.2-6.5 5.2-8.4-.2 1.8.6 3 1.8 3.4-.3-2.4.1-5.2.5-8z" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Desert Fire Tacos N Bar</span>
+          <span class="brand-loc">Coachella Valley Catering</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#package">All-Inclusive Package</a>
+        <a href="#menu">Menu Highlights</a>
+        <a href="#booking">How Booking Works</a>
+        <a href="#quote">Contact</a>
+      </nav>
+
+      <a href="#quote" class="btn btn-primary nav-cta">Request a Quote</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <a href="#package" class="mobile-nav-link">All-Inclusive Package</a>
+    <a href="#menu" class="mobile-nav-link">Menu Highlights</a>
+    <a href="#booking" class="mobile-nav-link">How Booking Works</a>
+    <a href="#quote" class="mobile-nav-link">Contact &amp; Quote</a>
+    <a href="#quote" class="btn btn-primary mobile-nav-link">Request a Quote</a>
+  </div>
+
+  <main id="top">
+    <!-- 1. Hero Section -->
+    <section class="hero">
+      <div class="hero-sun" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            Based in Desert Hot Springs &bull; Serving Palm Springs &amp; Palm Desert
+          </div>
+
+          <h1 class="hero-title">
+            Authentic Taco Cart Catering &amp; <span class="accent">Agua Fresca Bar</span> for Your Next Event
+          </h1>
+
+          <p class="hero-subtitle">
+            All-Inclusive Per-Person Taco Catering Across the Coachella Valley
+          </p>
+
+          <div class="hero-actions">
+            <a href="#quote" class="btn btn-primary">
+              Request a Quote
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#package" class="btn btn-outline-light">See Everything Included</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="hero-stat">
+              <strong>4 Meats + Quesadillas</strong>
+              <span>Chosen from 7 house options</span>
+            </div>
+            <div class="hero-stat">
+              <strong>House Agua Fresca Bar</strong>
+              <span>1 to 3 five-gallon dispensers</span>
+            </div>
+            <div class="hero-stat">
+              <strong>2 Full Hours Live Service</strong>
+              <span>Plates, cups &amp; utensils included</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-feature-card" aria-label="Catering Snapshot">
+          <div class="hero-card-top">
+            <h3>The Desert Fire Experience</h3>
+            <span class="hero-pill">All-Inclusive</span>
+          </div>
+          <ul class="hero-card-list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Freshly grilled tacos &amp; melty quesadillas cooked live on site</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Complimentary rice, beans, 7 fresh toppings &amp; 2 signature salsas</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>5-gallon house-made Aguas Frescas scaled to your guest count</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Full prep, setup, supplies, 2 propane tanks &amp; clean breakdown</span>
+            </li>
+          </ul>
+          <div class="hero-card-note">
+            Custom Per-Person Quotes Based on Guest Count
+          </div>
+        </aside>
+      </div>
+
+      <!-- Desert Mountain Horizon Silhouette -->
+      <svg class="hero-horizon" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#f5ede2" fill-opacity="0.22" d="M0,78L120,56L240,74L390,34L540,68L680,42L840,76L1010,28L1160,64L1310,45L1440,70L1440,120L0,120Z"></path>
+        <path fill="#f5ede2" d="M0,98L180,78L340,94L520,62L710,92L910,58L1110,88L1290,66L1440,86L1440,120L0,120Z"></path>
+      </svg>
+    </section>
+
+    <!-- 2. All-Inclusive Taco Catering Package -->
+    <section id="package" class="section-pad package-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">One Seamless Experience</span>
+          <h2 class="section-title">All-Inclusive Taco Catering Package</h2>
+          <p class="section-subtitle">
+            Every booking is a complete, turnkey per-person catering experience—zero surprise add-ons for plates, drinks, or setup.
+          </p>
+        </div>
+
+        <div class="package-shell">
+          <div class="package-banner">
+            <div class="package-banner-text">
+              <span class="tag">Everything Included In Every Booking</span>
+              <h3>Desert Fire Full-Service Taco Cart &amp; Agua Fresca Bar</h3>
+              <p>Custom Per-Person Quotes Based on Guest Count</p>
+            </div>
+            <a href="#quote" class="btn btn-gold">Get a Quote</a>
+          </div>
+
+          <div class="package-grid">
+            <!-- Meats & Hot Food -->
+            <article class="pkg-card">
+              <div class="pkg-card-head">
+                <div class="pkg-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2c.6 3.2-1.2 4.8-1.2 7.2 0 1.4 1 2.5 2.4 2.5 1.7 0 2.8-1.5 2.8-3.4 2.4 1.9 3.5 4.5 3.5 7A7.5 7.5 0 1 1 4.5 15c0-3.4 2.2-6.5 5.2-8.4-.2 1.8.6 3 1.8 3.4-.3-2.4.1-5.2.5-8z"></path>
+                  </svg>
+                </div>
+                <h4>Hot Off the Plancha</h4>
+              </div>
+              <ul class="pkg-list">
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span><strong>Your Choice of 4 Meats</strong> (out of 7 house options)</span>
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span><strong>Fresh Quesadillas Included</strong> for your guests</span>
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span><strong>Complimentary Rice &amp; Complimentary Beans</strong></span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- Toppings & Salsas -->
+            <article class="pkg-card">
+              <div class="pkg-card-head">
+                <div class="pkg-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 11h18"></path>
+                    <path d="M5 11a7 7 0 0 0 14 0"></path>
+                    <path d="M8 21h8"></path>
+                    <path d="M12 18v3"></path>
+                  </svg>
+                </div>
+                <h4>Toppings &amp; Signature Salsas</h4>
+              </div>
+              <ul class="pkg-list">
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span><strong>7 Fresh Condiments &amp; Toppings</strong> prepared crisp and ready</span>
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span><strong>2 Signature House Salsas:</strong> Mild Green &amp; Habanero Hot</span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- House-Made Agua Fresca -->
+            <article class="pkg-card">
+              <div class="pkg-card-head">
+                <div class="pkg-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M8 2h8l-1 18a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2L8 2z"></path>
+                    <path d="M6 6h12"></path>
+                  </svg>
+                </div>
+                <h4>House-Made Agua Fresca</h4>
+              </div>
+              <p style="font-size: 0.9rem; color: var(--text-muted);">
+                Served chilled in 5-gallon dispensers scaled to your guest count:
+              </p>
+              <div class="agua-tiers">
+                <div class="agua-tier-row">
+                  <strong>Up to 99 guests</strong>
+                  <span>1 Five-Gallon Dispenser</span>
+                </div>
+                <div class="agua-tier-row">
+                  <strong>100–199 guests</strong>
+                  <span>2 Five-Gallon Dispensers</span>
+                </div>
+                <div class="agua-tier-row">
+                  <strong>200+ guests</strong>
+                  <span>3 Five-Gallon Dispensers</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Supplies & Equipment -->
+            <article class="pkg-card">
+              <div class="pkg-card-head">
+                <div class="pkg-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="7" width="20" height="14" rx="2"></rect>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                  </svg>
+                </div>
+                <h4>Full Event Supplies &amp; Equipment</h4>
+              </div>
+              <ul class="pkg-list">
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>All plates, cups, napkins &amp; utensils provided</span>
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Custom supply order &amp; fresh daily ingredients</span>
+                </li>
+                <li>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Commercial taco cart setup &amp; <strong>2 full propane tanks</strong></span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- Full-Service Timeline & Prep -->
+            <article class="pkg-card">
+              <div class="pkg-card-head">
+                <div class="pkg-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </div>
+                <h4>Full-Service Timeline &amp; Prep</h4>
+              </div>
+              <div class="timeline-grid">
+                <div class="timeline-pill">
+                  <strong>4–6 Hours</strong>
+                  <span>Off-site prep</span>
+                </div>
+                <div class="timeline-pill">
+                  <strong>1.5 Hours</strong>
+                  <span>On-site setup</span>
+                </div>
+                <div class="timeline-pill">
+                  <strong>2 Full Hours</strong>
+                  <span>Live serving</span>
+                </div>
+                <div class="timeline-pill">
+                  <strong>30 Minutes</strong>
+                  <span>Clean breakdown</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="package-footer-bar">
+            <p>Planning an intimate backyard gathering or a 250-guest celebration? We tailor your quote to your headcount.</p>
+            <a href="#quote" class="btn btn-primary">Get a Quote</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Menu Highlights -->
+    <section id="menu" class="section-pad menu-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow eyebrow-dark-bg">Bold Desert Flavors</span>
+          <h2 class="section-title section-title-light">Menu Highlights</h2>
+          <p class="section-subtitle section-subtitle-light">
+            Crafted from scratch with authentic seasonings, slow-marinated meats, and refreshing fruit-forward Aguas Frescas.
+          </p>
+        </div>
+
+        <div class="menu-grid">
+          <!-- Meats Card -->
+          <article class="menu-card">
+            <div class="menu-card-top">
+              <h3>Meats</h3>
+              <span class="menu-badge">Choose 4 of 7</span>
+            </div>
+            <div class="menu-items">
+              <div class="menu-item">
+                <span class="menu-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Carne Asada</strong>
+                  <span>Citrus-marinated steak seared hot on the grill</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <span class="menu-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Al Pastor</strong>
+                  <span>Achiote &amp; chile-spiced pork with sweet pineapple notes</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <span class="menu-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Pollo Asado</strong>
+                  <span>Juicy, herb-and-citrus grilled chicken</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <span class="menu-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Carnitas</strong>
+                  <span>Slow-braised, tender pork with crispy edges</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <span class="menu-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Chorizo</strong>
+                  <span>Savory, bold spiced Mexican sausage</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <span class="menu-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Birria</strong>
+                  <span>Rich, slow-simmered chile beef</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <span class="menu-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Veggie / Nopales</strong>
+                  <span>Grilled cactus &amp; seasoned vegetables</span>
+                </div>
+              </div>
+            </div>
+            <div class="menu-note">Ask for full 7-meat list when requesting your quote</div>
+          </article>
+
+          <!-- Salsas & Sides Card -->
+          <article class="menu-card">
+            <div class="menu-card-top">
+              <h3>Salsas &amp; Sides</h3>
+              <span class="menu-badge">All Included</span>
+            </div>
+            <div class="menu-items">
+              <div class="menu-item">
+                <span class="menu-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Mild Green Salsa</strong>
+                  <span>Bright tomatillo, cilantro &amp; roasted jalapeno blend</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <span class="menu-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Habanero Hot Salsa</strong>
+                  <span>Fiery signature desert heat for spice lovers</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <span class="menu-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Fresh Quesadillas</strong>
+                  <span>Golden griddled tortillas with melted cheese</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <span class="menu-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Complimentary Rice</strong>
+                  <span>Fluffy, seasoned Mexican red rice</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <span class="menu-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Complimentary Beans</strong>
+                  <span>Warm, rich house-cooked pinto beans</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <span class="menu-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>7 Fresh Condiments</strong>
+                  <span>Cilantro, diced onion, limes, radishes, pickled onions, jalapenos &amp; grilled onions</span>
+                </div>
+              </div>
+            </div>
+            <div class="menu-note">Every taco bar comes fully stocked with sides &amp; toppings</div>
+          </article>
+
+          <!-- House-Made Aguas Frescas Card -->
+          <article class="menu-card">
+            <div class="menu-card-top">
+              <h3>House-Made Aguas Frescas</h3>
+              <span class="menu-badge">5-Gal Dispensers</span>
+            </div>
+            <div class="menu-items">
+              <div class="menu-item">
+                <span class="menu-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Horchata</strong>
+                  <span>Creamy cinnamon-kissed sweet rice beverage</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <span class="menu-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Jamaica</strong>
+                  <span>Crisp, ruby-red hibiscus flower infusion</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <span class="menu-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Pineapple</strong>
+                  <span>Bright, tropical fresh-blended pina fresca</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <span class="menu-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Cucumber Lime</strong>
+                  <span>Cool, ultra-refreshing desert heat reliever</span>
+                </div>
+              </div>
+            </div>
+            <div class="menu-note">1 dispenser (&le;99 guests) &bull; 2 dispensers (100–199) &bull; 3 dispensers (200+)</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. How Booking Works -->
+    <section id="booking" class="section-pad steps-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Simple &amp; Stress-Free</span>
+          <h2 class="section-title">How Booking Works</h2>
+          <p class="section-subtitle">
+            Three straightforward steps to lock in Desert Fire Tacos N Bar for your event date.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-number">1</div>
+            <h3>Share Your Event Details</h3>
+            <p>
+              Share your event date, city, and estimated guest count using our quick quote form below—or reach out by phone or email.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-number">2</div>
+            <h3>Receive Your Custom Quote</h3>
+            <p>
+              Receive your custom per-person quote tailored to your headcount, along with our full 7-meat list and Agua Fresca selections.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-number">3</div>
+            <h3>Lock In Your Date</h3>
+            <p>
+              Lock in your date with a 50% deposit. Your remaining balance is simply due 1–2 days before the event.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Quote Request & Contact Form -->
+    <section id="quote" class="section-pad quote-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Reserve Your Date</span>
+          <h2 class="section-title">Request a Custom Quote</h2>
+          <p class="section-subtitle">
+            Tell us about your event and see how many 5-gallon Aguas Frescas are included with your guest count.
+          </p>
+        </div>
+
+        <div class="quote-layout">
+          <div class="quote-form-card">
+            <h3>Event Quote Request</h3>
+            <p>Fill out your details below to launch a pre-filled quote email straight to our team.</p>
+
+            <form id="quoteForm" class="form-grid" novalidate>
+              <div class="field">
+                <label for="clientName">Your Name</label>
+                <input
+                  type="text"
+                  id="clientName"
+                  name="clientName"
+                  placeholder="e.g., Maria Gonzalez"
+                  required
+                />
+              </div>
+
+              <div class="form-grid-2">
+                <div class="field">
+                  <label for="eventDate">Event Date</label>
+                  <input
+                    type="date"
+                    id="eventDate"
+                    name="eventDate"
+                    required
+                  />
+                </div>
+
+                <div class="field">
+                  <label for="eventCity">City / Location</label>
+                  <input
+                    type="text"
+                    id="eventCity"
+                    name="eventCity"
+                    list="valleyCities"
+                    placeholder="e.g., Palm Springs"
+                    required
+                  />
+                  <datalist id="valleyCities">
+                    <option value="Desert Hot Springs"></option>
+                    <option value="Palm Springs"></option>
+                    <option value="Cathedral City"></option>
+                    <option value="Rancho Mirage"></option>
+                    <option value="Palm Desert"></option>
+                    <option value="Indio"></option>
+                    <option value="Coachella"></option>
+                    <option value="La Quinta"></option>
+                  </datalist>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="guestCount">Estimated Guest Count</label>
+                <input
+                  type="number"
+                  id="guestCount"
+                  name="guestCount"
+                  min="1"
+                  max="2000"
+                  step="1"
+                  placeholder="e.g., 120"
+                  required
+                />
+              </div>
+
+              <!-- Live Agua Fresca Tier Preview -->
+              <div class="agua-preview-box" id="aguaPreview" aria-live="polite">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M8 2h8l-1 18a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2L8 2z"></path>
+                  <path d="M6 6h12"></path>
+                </svg>
+                <div>
+                  <strong id="aguaPreviewTitle">Enter your guest count to preview your Agua Fresca tier</strong>
+                  <span id="aguaPreviewSub">Up to 99 guests: 1 dispenser &bull; 100–199: 2 dispensers &bull; 200+: 3 dispensers</span>
+                </div>
+              </div>
+
+              <div class="form-submit-wrap">
+                <button type="submit" class="btn btn-primary">
+                  Send Quote Request via Email
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </button>
+                <p class="form-helper">
+                  Submitting opens your email app pre-addressed to <strong>desertfiretacosnbar@gmail.com</strong> with your event details.
+                </p>
+              </div>
+
+              <div id="quoteConfirmation" class="quote-confirmation" role="status"></div>
+            </form>
+          </div>
+
+          <aside class="contact-card" aria-label="Direct Contact Information">
+            <h3>Prefer to Call or Email Directly?</h3>
+            <p>
+              Tap below on mobile to call or send us a message anytime. We respond quickly with custom per-person pricing for your date.
+            </p>
+
+            <div class="contact-links">
+              <a href="tel:(626)324-2637" class="contact-link-box">
+                <span class="contact-link-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <span>
+                  <span class="contact-link-label">Tap to Call / Text</span>
+                  <span class="contact-link-val">(626)324-2637</span>
+                </span>
+              </a>
+
+              <a href="mailto:desertfiretacosnbar@gmail.com?subject=Taco%20Catering%20Quote%20Inquiry" class="contact-link-box">
+                <span class="contact-link-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </span>
+                <span>
+                  <span class="contact-link-label">Tap to Email</span>
+                  <span class="contact-link-val">desertfiretacosnbar@gmail.com</span>
+                </span>
+              </a>
+            </div>
+
+            <div class="contact-base-box">
+              <strong>Home Base &amp; Booking Terms</strong>
+              Based in Desert Hot Springs, CA. Dates are secured with a 50% deposit, with the remaining balance due 1–2 days prior to your event.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Desert Fire Tacos N Bar</h3>
+          <p>
+            Authentic live taco cart catering &amp; house-made Agua Fresca bar bringing bold desert flavors to weddings, birthdays, corporate events, and private celebrations.
+          </p>
+        </div>
+
+        <div class="footer-areas">
+          <h4>Proudly Serving the Coachella Valley</h4>
+          <div class="area-chips">
+            <span class="area-chip">Desert Hot Springs</span>
+            <span class="area-chip">Palm Springs</span>
+            <span class="area-chip">Cathedral City</span>
+            <span class="area-chip">Rancho Mirage</span>
+            <span class="area-chip">Palm Desert</span>
+            <span class="area-chip">Indio</span>
+            <span class="area-chip">Coachella Valley</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="copyrightYear">2026</span> Desert Fire Tacos N Bar Luxury Catering LLC. All rights reserved.</span>
+        <span>All-Inclusive Taco Cart Catering &amp; Agua Fresca Bar</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const BUSINESS_EMAIL = "desertfiretacosnbar@gmail.com";
+
+      // Mobile Navigation Toggle
+      const menuToggle = document.getElementById("menuToggle");
+      const mobileDrawer = document.getElementById("mobileDrawer");
+      const mobileLinks = document.querySelectorAll(".mobile-nav-link");
+
+      function setDrawer(open) {
+        mobileDrawer.classList.toggle("open", open);
+        menuToggle.setAttribute("aria-expanded", String(open));
+        mobileDrawer.setAttribute("aria-hidden", String(!open));
+      }
+
+      if (menuToggle && mobileDrawer) {
+        menuToggle.addEventListener("click", function () {
+          const isOpen = mobileDrawer.classList.contains("open");
+          setDrawer(!isOpen);
+        });
+
+        mobileLinks.forEach(function (link) {
+          link.addEventListener("click", function () {
+            setDrawer(false);
+          });
+        });
+      }
+
+      // Live Guest Count -> Agua Fresca Dispenser Preview
+      const guestInput = document.getElementById("guestCount");
+      const aguaPreviewTitle = document.getElementById("aguaPreviewTitle");
+      const aguaPreviewSub = document.getElementById("aguaPreviewSub");
+
+      function getAguaDetails(count) {
+        if (!count || isNaN(count) || count < 1) {
+          return {
+            dispensers: 0,
+            title: "Enter your guest count to preview your Agua Fresca tier",
+            sub: "Up to 99 guests: 1 dispenser • 100–199: 2 dispensers • 200+: 3 dispensers",
+            label: "TBD based on guest count"
+          };
+        }
+        if (count <= 99) {
+          return {
+            dispensers: 1,
+            title: "Includes 1 Five-Gallon House-Made Agua Fresca Dispenser",
+            sub: "For up to 99 guests — choose from Horchata, Jamaica, Pineapple, or Cucumber Lime.",
+            label: "1 Five-Gallon Agua Fresca (Up to 99 guests tier)"
+          };
+        }
+        if (count <= 199) {
+          return {
+            dispensers: 2,
+            title: "Includes 2 Five-Gallon House-Made Agua Fresca Dispensers",
+            sub: "For 100–199 guests — mix and match two flavors like Horchata & Jamaica!",
+            label: "2 Five-Gallon Aguas Frescas (100–199 guests tier)"
+          };
+        }
+        return {
+          dispensers: 3,
+          title: "Includes 3 Five-Gallon House-Made Agua Fresca Dispensers",
+          sub: "For 200+ guests — keep the crowd refreshed with three 5-gallon dispensers!",
+          label: "3 Five-Gallon Aguas Frescas (200+ guests tier)"
+        };
+      }
+
+      function updateAguaPreview() {
+        const count = parseInt(guestInput.value, 10);
+        const info = getAguaDetails(count);
+        aguaPreviewTitle.textContent = info.title;
+        aguaPreviewSub.textContent = info.sub;
+      }
+
+      if (guestInput) {
+        guestInput.addEventListener("input", updateAguaPreview);
+      }
+
+      // Quote Form -> Pre-filled mailto: Submission
+      const quoteForm = document.getElementById("quoteForm");
+      const confirmationBox = document.getElementById("quoteConfirmation");
+
+      if (quoteForm) {
+        quoteForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+
+          if (!quoteForm.reportValidity()) {
+            return;
+          }
+
+          const name = document.getElementById("clientName").value.trim();
+          const eventDate = document.getElementById("eventDate").value.trim();
+          const city = document.getElementById("eventCity").value.trim();
+          const guests = parseInt(guestInput.value, 10);
+          const aguaInfo = getAguaDetails(guests);
+
+          const subject = "Taco Catering Quote Request - " + name + " (" + eventDate + ")";
+          const bodyLines = [
+            "Hello Desert Fire Tacos N Bar,",
+            "",
+            "I would like to request a custom per-person quote for my upcoming event:",
+            "",
+            "Name: " + name,
+            "Event Date: " + eventDate,
+            "City / Location: " + city,
+            "Estimated Guest Count: " + guests,
+            "Included Agua Fresca Tier: " + aguaInfo.label,
+            "",
+            "Please send over my custom per-person quote and your full 7-meat list.",
+            "",
+            "Thank you!"
+          ];
+
+          const mailtoHref =
+            "mailto:" +
+            BUSINESS_EMAIL +
+            "?subject=" +
+            encodeURIComponent(subject) +
+            "&body=" +
+            encodeURIComponent(bodyLines.join("\n"));
+
+          confirmationBox.innerHTML =
+            "<strong>Opening your email app...</strong> If it doesn't open automatically, " +
+            '<a href="' + mailtoHref + '" style="text-decoration: underline; font-weight: 700;">click here to launch your pre-filled quote email</a> ' +
+            "addressed to <strong>" + BUSINESS_EMAIL + "</strong>.";
+          confirmationBox.classList.add("visible");
+
+          window.location.href = mailtoHref;
+        });
+      }
+
+      // Dynamic Year in Footer
+      const yearEl = document.getElementById("copyrightYear");
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+    })();
+  </script>
+</body>
+</html>
